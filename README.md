@@ -1,4 +1,4 @@
-# garbanzo
+# Ambient
 
 [![Build smarthr](https://github.com/approvers/smarthr/actions/workflows/build.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/build.yaml)
 [![clippy](https://github.com/approvers/smarthr/actions/workflows/clippy.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/clippy.yaml)
