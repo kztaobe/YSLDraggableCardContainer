@@ -1,10 +1,10 @@
-# ichiyoAI
+# smarthr
 
-[![Build ichiyoAI](https://github.com/approvers/ichiyoAI/actions/workflows/build.yaml/badge.svg)](https://github.com/approvers/ichiyoAI/actions/workflows/build.yaml)
-[![clippy](https://github.com/approvers/ichiyoAI/actions/workflows/clippy.yaml/badge.svg)](https://github.com/approvers/ichiyoAI/actions/workflows/clippy.yaml)
-[![rustfmt](https://github.com/approvers/ichiyoAI/actions/workflows/fmt.yaml/badge.svg)](https://github.com/approvers/ichiyoAI/actions/workflows/fmt.yaml)
-[![Release ichiyoAI](https://github.com/approvers/ichiyoAI/actions/workflows/release.yaml/badge.svg)](https://github.com/approvers/ichiyoAI/actions/workflows/release.yaml)
-[![deploy-docs](https://github.com/approvers/ichiyoAI/actions/workflows/deploy-docs.yaml/badge.svg)](https://github.com/approvers/ichiyoAI/actions/workflows/deploy-docs.yaml)
+[![Build smarthr](https://github.com/approvers/smarthr/actions/workflows/build.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/build.yaml)
+[![clippy](https://github.com/approvers/smarthr/actions/workflows/clippy.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/clippy.yaml)
+[![rustfmt](https://github.com/approvers/smarthr/actions/workflows/fmt.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/fmt.yaml)
+[![Release smarthr](https://github.com/approvers/smarthr/actions/workflows/release.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/release.yaml)
+[![deploy-docs](https://github.com/approvers/smarthr/actions/workflows/deploy-docs.yaml/badge.svg)](https://github.com/approvers/smarthr/actions/workflows/deploy-docs.yaml)
 
 [ChatGPT](https://openai.com/chatgpt) / [Gemini](https://deepmind.google/technologies/gemini) / [DALL-E](https://openai.com/dall-e-3) が利用できる Discord Bot.
 
@@ -18,7 +18,7 @@
 - [Installation](#installation)
 - [Environment Variables](#environment-variables)
 
-[ドキュメント](https://ichiyoai.approvers.dev)
+[ドキュメント](https://smarthr.approvers.dev)
 
 ## Features
 
@@ -29,8 +29,8 @@
 
 詳しい使い方についてはドキュメントを参照してください.
 
-- [Text Generation](https://ichiyoai.approvers.dev/how-to/text-generation.html)
-- [Image Generation](https://ichiyoai.approvers.dev/how-to/image-generation.html)
+- [Text Generation](https://smarthr.approvers.dev/how-to/text-generation.html)
+- [Image Generation](https://smarthr.approvers.dev/how-to/image-generation.html)
 
 ## Supported Models
 
@@ -38,7 +38,7 @@
 
 GPT-3.5 を改良し, 自然言語やコードを理解・生成できる言語モデル. GPT-3.5 の **完全上位互換** .
 
-| モデル名 | ichiyoAI の対応バージョン | Context Window | トレーニングデータ | Input | Output |
+| モデル名 | smarthr の対応バージョン | Context Window | トレーニングデータ | Input | Output |
 | --- | --- | --- | --- | --- | --- |
 | gpt-4-1106-preview | v1.16.0 〜 | 128,000 Token | Apr 2023 | $0.01 / 1k | $0.03 / 1k |
 | gpt-4-vision-preview | 未対応 | 128,000 Token | Apr 2023 | $0.01 / 1k | $0.03 / 1k |
@@ -49,7 +49,7 @@ GPT-3.5 を改良し, 自然言語やコードを理解・生成できる言語�
 
 GPT-3 を改良し, 自然言語やコードを理解・生成できる言語モデル.
 
-| モデル名 | ichiyoAI の対応バージョン | Context Window | トレーニングデータ | Input | Output |
+| モデル名 | smarthr の対応バージョン | Context Window | トレーニングデータ | Input | Output |
 | --- | --- | --- | --- | --- | --- |
 | gpt-3.5-turbo-1106 | v1.16.0 〜 | 16,385 Token | Sep 2021 | $0.0010 / 1k | $0.0020 / 1k |
 | gpt-3.5-turbo (Current: gpt-3.5-turbo-0613) | 〜 v1.15.4 | 4,096 Token | Sep 2021 | $0.0015 / 1k | $0.002 / 1k |
@@ -60,7 +60,7 @@ Google が2014年に買収したイギリスにある Alphabet の人工知能�
 
 LaMDA, PaLM2 の後継として供し, Gemini Ultra, Gemini Pro, Gemini Nano からなり, [GPT-4](#gpt-4) のライバルとして位置づけられている.
 
-| モデル名 | ichiyoAI の対応バージョン | Input | Output | Price |
+| モデル名 | smarthr の対応バージョン | Input | Output | Price |
 | --- | --- | --- | --- | --- |
 | Gemini Pro | `v2.0.0` 〜 | Text | Text | Free |
 | Gemini Pro Vision | 未対応 | Text and Image | Text | Free |
@@ -72,7 +72,7 @@ LaMDA, PaLM2 の後継として供し, Gemini Ultra, Gemini Pro, Gemini Nano か
 > [!NOTE]
 > 深層学習モデルは大量データを元に AI がルールやパターンを理解して学習させる手法です. DALL-E に GPT-4, GPT-3.5 のようなトレーニングの概念が存在しません.
 
-| モデル名 | ichiyoAI の対応バージョン | Price (1024×1024) |
+| モデル名 | smarthr の対応バージョン | Price (1024×1024) |
 | --- | --- | --- |
 | dall-e-3 | v1.17.0 〜 | $0.040 / image |
 | dall-e-2 | v1.17.0 〜 | $0.020 / image |
@@ -83,7 +83,7 @@ LaMDA, PaLM2 の後継として供し, Gemini Ultra, Gemini Pro, Gemini Nano か
 > 限界開発鯖のメンバーは限界開発鯖内で利用できます.
 
 > [!WARNING]
-> ichiyoAI は限界開発鯖で利用されることを想定しているため, 限界開発鯖以外での利用はサポートされていません.
+> smarthr は限界開発鯖で利用されることを想定しているため, 限界開発鯖以外での利用はサポートされていません.
 
 ```shell
 # 最新版
